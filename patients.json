@@ -1,0 +1,23 @@
+[
+    {
+        "Patient_ID": "P001",
+        "Name": "Anu",
+        "Age": 25,
+        "Gender": "F",
+        "Phone": "1234567890"
+    },
+    {
+        "Patient_ID": "P002",
+        "Name": "Shahina",
+        "Age": 22,
+        "Gender": "F",
+        "Phone": "9854289654"
+    },
+    {
+        "Patient_ID": "P003",
+        "Name": "Paul",
+        "Age": 50,
+        "Gender": "M",
+        "Phone": "7896541230"
+    }
+]
