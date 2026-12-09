@@ -40,7 +40,7 @@ MediSlot/
 Screenshots of the application will be added here.
 
 ### Main Menu
-![Main Menu](screenshots/main_menu.png)
+![Main Menu](main_menu.png)
 
 ### Patient Registration
 ![Registration](screenshots/reg.png)
