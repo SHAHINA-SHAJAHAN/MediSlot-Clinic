@@ -43,28 +43,28 @@ Screenshots of the application will be added here.
 ![Main Menu](main_menu.png)
 
 ### Patient Registration
-![Registration](screenshots/reg.png)
+![Registration](reg.png)
 
 ### Patient Login
-![Login](screenshots/login.png)
+![Login](login.png)
 
 ### Patient Data
-![Patient Data](screenshots/patient_data.png)
+![Patient Data](patient_data.png)
 
 ### Appointment Booking
-![Appointment Booking](screenshots/appointmnt.png)
+![Appointment Booking](appointmnt.png)
 
 ### Booking Confirmation
-![Booking Confirmation](screenshots/booking_confirm.png)
+![Booking Confirmation](booking_confirm.png)
 
 ### Appointment Data
-![Appointment Data](screenshots/appointment_data.png)
+![Appointment Data](appointment_data.png)
 
 ### View Appointments
-![View Appointments](screenshots/view.png)
+![View Appointments](view.png)
 
 ### Appointment Cancellation
-![Cancellation](screenshots/cancel.png)
+![Cancellation](cancel.png)
 
 ## How to Run
 
