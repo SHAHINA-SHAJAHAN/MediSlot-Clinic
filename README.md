@@ -1,6 +1,8 @@
 # MediSlot – Clinic Appointment Management System
 
-MediSlot is a Python-based clinic appointment management system designed to simplify patient registration and appointment handling. It allows patients to register, log in, view their profiles, book appointments, check available time slots, view existing appointments and cancel bookings.
+MediSlot is a Python-based Clinic Appointment Management System designed to make clinic appointment booking simpler and more convenient.
+
+The main idea is to allow patients to manage their appointments independently without depending on clinic staff for every booking. Patients can register, log in, explore available departments and doctors, select suitable time slots, book appointments, view their bookings and cancel appointments through a simple menu-driven interface.
 
 ## Features
 
